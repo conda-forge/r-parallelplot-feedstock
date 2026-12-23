@@ -3,7 +3,7 @@
 
 package:
   name: r-parallelplot
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 1ce71ae05505b23db134e718db9d014174fa8fe6034f7a4858c3eaffd98f9051
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
